@@ -8,7 +8,7 @@
         Spacing="20"
         Padding="20">
         <Label 
-            Text="SEMANA 6 : SERVICIOS WEB"
+            Text="SEMANA 6 y 7 : SERVICIOS WEB"
             TextColor="Aqua"
             FontSize="25"
             VerticalOptions="Center" 
@@ -57,6 +57,8 @@
                                         <RowDefinition/>
                                         <RowDefinition/>
                                         <RowDefinition/>
+                                        <RowDefinition/>
+                                        <RowDefinition/>
                                     </Grid.RowDefinitions>
 
                                     <Grid.ColumnDefinitions>
@@ -85,12 +87,25 @@
                                            FontSize="15"
                                            Grid.Column="3"
                                            Grid.Row="0"/>
+
+                                    
                                 </Grid>
+                                
+                                         
                             </StackLayout>
                         </ViewCell>
                     </DataTemplate>
                 </ListView.ItemTemplate>
             </ListView>
-    </VerticalStackLayout>
+            <Button x:Name="btnActualizar"
+       Clicked="btnActualizar_Clicked"
+       Text="Actualizar"
+        Grid.Row="1"
+        />
+            <Button x:Name="btnEliminar"
+        Text="Eliminar"
+        Clicked="btnEliminar_Clicked"
+        Grid.Row="2"/>
+        </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
